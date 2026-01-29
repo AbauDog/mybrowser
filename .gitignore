@@ -1,0 +1,35 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.opentdb
+*.in
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Publish
+**/publish/
+
+# Nuget
+packages/
+*.nupkg
+
+# Visual Studio Code
+.vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Executables (if you want to ignore all exes/dlls)
+# *.exe
+# *.dll
+# But usually bin/ and obj/ cover generated ones. 
+# Keep specific dlls if they are dependencies in lib folders.
